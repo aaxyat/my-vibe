@@ -1,0 +1,21 @@
+# Secrets — API keys and credentials
+.env
+.env.*
+*.env
+
+# Machine-local state
+trusted_folders.toml
+local_projects.toml
+cache.toml
+vibehistory
+*.lock
+logs/
+cache/
+scratch/
+worktrees/
+shell-tool/
+
+# Editor and OS noise
+.DS_Store
+*.bak
+*.bak[0-9]*
