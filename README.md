@@ -7,8 +7,10 @@ machine can be brought to the same working environment.
 Vibe Desktop and the `vibe` CLI read one home directory (`~/.vibe`, or
 `$VIBE_HOME`), so a single copy covers both.
 
-**Status: scaffold.** This repository holds a README and a `.gitignore` only.
-Nothing has been captured from `~/.vibe` yet.
+**Status: scaffold.** One setting is captured so far —
+[`config/config.toml`](config/config.toml) turns off the `Co-Authored-By`
+commit trailer (`include_commit_signature = false`). Nothing else has been
+captured from `~/.vibe` yet.
 
 ## What travels
 

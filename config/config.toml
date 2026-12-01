@@ -1,0 +1,9 @@
+# Settings exported from ~/.vibe/config.toml
+#
+# Only the settings deliberately kept here are listed. Anything absent falls
+# back to Vibe's built-in default, so this file is safe to copy over a fresh
+# ~/.vibe/config.toml on a new machine.
+
+# Git commit behavior
+# Do not append a "Co-Authored-By: Mistral Vibe" trailer to commits.
+include_commit_signature = false
